@@ -1,0 +1,59 @@
+.navbar-container {
+  background-color: #2596be;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  height: 90px;
+  align-items: center;
+  padding: 0 20px;
+  /* Spread title and buttons */
+  justify-content: space-between;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px; /* space between buttons */
+}
+
+.nav-bar-title {
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.home-button {
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 10px;
+  border-radius: 20px;
+  width: 100px;
+  text-align: center;
+}
+.activities-button {
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 10px;
+  border-radius: 20px;
+  width: 100px;
+  text-align: center;
+}
+.aboutme-button {
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 10px;
+  border-radius: 20px;
+  width: 100px;
+  text-align: center;
+}
+
+.home-button:hover,
+.activities-button:hover,
+.aboutme-button:hover {
+  background-color: white;
+  color: #2596be;
+  cursor: pointer;
+  transition: 0.3s;
+}

@@ -1,53 +1,124 @@
-.calc-screen {
-  width: 270px;
-  padding: 10px;
-  font-size: 24px;
-  text-align: right;
-  border-radius: 10px;
-  border: 0.5px solid #ccc;
-  display: inline-block;
-  padding: 10px;
-}
-
-.operation-button {
-  cursor: pointer;
-  width: 65px;
-  height: 50px;
-  text-align: center;
-}
-
-.buttons-container {
-  margin-top: 20px;
+/* --- LAYOUT WRAPPERS (App.jsx) --- */
+.calc-app-wrapper {
   display: flex;
-  gap: 10px;
+  justify-content: center;
+  padding: 50px 0;
+  min-height: 100vh;
 }
 
-.number-button {
-  cursor: pointer;
-  width: 65px;
-  height: 50px;
-  text-align: center;
-  border-radius: 10px;
-  border: 0.5px solid #ccc;
-}
-
-.calculator-body {
+.calc-container {
+  width: 350px;
+  padding: 20px;
+  background-color: #f7f7f7;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
-.clear-button {
-  cursor: pointer;
-  width: 100%;
-  height: 50px;
-  text-align: center;
-  border-radius: 10px;
-  border: 0.5px solid #ccc;
+.calc-title {
+  margin-bottom: 20px;
+  color: #333;
 }
 
+/* --- DISPLAY SCREENS (CalcScreen.jsx) --- */
+.calc-display-area {
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.calc-screen {
+  width: 100%;
+  text-align: right;
+  padding: 5px 10px;
+  display: block;
+  font-family: monospace;
+}
+
+.expression-screen {
+  font-size: 18px;
+  color: #666;
+  min-height: 25px;
+}
+
+.result-screen {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1c4274; /* Highlight final result */
+}
+
+
+/* --- BUTTONS (CalcButtons.jsx) --- */
+
+.buttons-main-wrapper { 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.buttons-container {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.number-button,
+.operation-button,
+.equals-button,
+.clear-button {
+  cursor: pointer;
+  width: 65px;
+  height: 60px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+  transition: all 0.1s ease;
+  background-color: white;
+  color: #333;
+}
+
+.number-button:hover, .operation-button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Operation Specific Styling */
+.operation-button {
+    background-color: #e0e0e0;
+    color: #1c4274;
+    font-weight: bold;
+}
+
+.equals-button {
+    background-color: #1c4274;
+    color: white;
+    font-weight: bold;
+}
+
+.equals-button:hover {
+    background-color: #2d5a9e;
+}
+
+/* Clear Button */
 .clear-container {
   display: flex;
   margin-top: 20px;
   width: 100%;
+}
+
+.clear-button {
+  width: 100%;
+  background-color: #d32f2f;
+  color: white;
+  font-weight: bold;
+}
+
+.clear-button:hover {
+    background-color: #b71c1c;
 }

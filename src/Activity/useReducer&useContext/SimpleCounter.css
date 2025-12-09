@@ -1,0 +1,65 @@
+.simple-counter {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  padding: 30px;
+  text-align: center;
+  min-width: 200px;
+  backdrop-filter: blur(10px);
+}
+
+.simple-counter h2 {
+  margin: 0 0 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.simple-counter .counter-value {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+.simple-counter-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.simple-counter-buttons button {
+  padding: 12px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 80px;
+}
+
+.simple-counter-buttons button.increment {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.simple-counter-buttons button.increment:hover {
+  background-color: #27ae60;
+  transform: scale(1.05);
+}
+
+.simple-counter-buttons button.decrement {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.simple-counter-buttons button.decrement:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}
+
+.simple-counter-buttons button:active {
+  transform: scale(0.95);
+}

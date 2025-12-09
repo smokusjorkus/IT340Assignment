@@ -1,37 +1,30 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+import "./SideBarStyle.css";
 
-const SideBar = () => {
+export default function SideBar({ isOpen, width, onClose }) {
   return (
-    <div>
-      <h2>HeheHaha</h2>
+    <motion.div
+      className="sidebar-container"
+      animate={{ x: isOpen ? 0 : -width }}
+      transition={{ duration: 0.3, ease: "easeInOut" }}
+      style={{ width }}
+    >
+      <div className="sidebar-header">
+        <h2>Activities</h2>
+        <button className="close-btn" onClick={onClose}>
+          &times;
+        </button>
+      </div>
 
-      {/* 1. Matches route: /NameCardAct */}
-      <Link to="/NameCardAct">
-        <button>Name Plate</button>
-      </Link>
-
-      {/* 2. Matches route: /ShoppingActivity (Assuming this is the counter/shopping one) */}
-      <Link to="/ShoppingActivity">
-        <button>Shopping / Counter</button>
-      </Link>
-
-      {/* 3. FIX: Added 'to="/MidtermExam"' to match your route */}
-      <Link to="/MidtermExam">
-        <button>Midterm</button>
-      </Link>
-
-      {/* 4. Matches route: /CalculatorActivity */}
-      <Link to="/CalculatorActivity">
-        <button>Calculator</button>
-      </Link>
-
-      {/* 5. Placeholder (Make sure you create a route for this later) */}
-      <Link to="/UseContextActivity">
-        <button>useContext & useReducer Act</button>
-      </Link>
-    </div>
+      <div className="sidebar-links">
+        <Link to="/NameCardAct">Name Plate</Link>
+        <Link to="/CountActivity">Count</Link>
+        <Link to="/MidtermExam">Midterm</Link>
+        <Link to="/CalculatorActivity">Calculator</Link>
+        <Link to="/ContextReducer">useContext & useReducer</Link>
+      </div>
+    </motion.div>
   );
-};
-
-export default SideBar;
+}

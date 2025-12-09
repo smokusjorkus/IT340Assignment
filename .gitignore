@@ -1,0 +1,26 @@
+# Dependencies
+/node_modules
+/package-lock.json
+/npm-debug.log
+
+# Build Artifacts
+/build
+/dist
+/out
+/coverage
+
+# Logs and Database
+*.log
+.DS_Store # Mac operating system files
+Thumbs.db # Windows thumbnail files
+
+# Environment Files (Credentials)
+.env 
+.env.local
+.env.development.local
+.env.production.local
+
+# IDE and Editor Files
+.vscode
+.idea
+*.sublime-workspace

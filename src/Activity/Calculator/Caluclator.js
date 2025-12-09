@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-import CalcButtons from "../../Components/CalcButtons";
-import CalcScreen from "../../Components/CalcScreen";
+import CalcButtons from "../Calculator/CalcButtons";
+import CalcScreen from "../Calculator/CalcScreen";
 
 function App() {
   const [expression, setExpression] = useState(""); // for input (top screen)
